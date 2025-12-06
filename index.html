@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alief Sya'arah Adam - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold text-indigo-600">Alief Adam</div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="text-gray-700 hover:text-indigo-600 transition"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="text-gray-700 hover:text-indigo-600 transition"
+              >About Me</a
+            >
+            <a
+              href="#projects"
+              class="text-gray-700 hover:text-indigo-600 transition"
+              >Projects</a
+            >
+            <a
+              href="#skills"
+              class="text-gray-700 hover:text-indigo-600 transition"
+              >Skills</a
+            >
+            <a
+              href="#contact"
+              class="text-gray-700 hover:text-indigo-600 transition"
+              >Contact</a
+            >
+          </div>
+          <button id="mobileMenuBtn" class="md:hidden text-gray-700">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+          <a
+            href="#home"
+            class="block text-gray-700 hover:text-indigo-600 transition"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="block text-gray-700 hover:text-indigo-600 transition"
+            >About Me</a
+          >
+          <a
+            href="#projects"
+            class="block text-gray-700 hover:text-indigo-600 transition"
+            >Projects</a
+          >
+          <a
+            href="#skills"
+            class="block text-gray-700 hover:text-indigo-600 transition"
+            >Skills</a
+          >
+          <a
+            href="#contact"
+            class="block text-gray-700 hover:text-indigo-600 transition"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section
+      id="home"
+      class="pt-32 pb-20 bg-gradient-to-br from-indigo-50 to-purple-50"
+    >
+      <div class="container mx-auto px-6 text-center">
+        <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-4">
+          Hi, I am Alief Sya'arah Adam
+        </h1>
+        <p class="text-2xl md:text-3xl text-indigo-600 font-semibold mb-8">
+          Fullstack Web Developer
+        </p>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+          Passionate about creating beautiful and functional web applications
+        </p>
+        <a
+          href="#contact"
+          class="inline-block bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition"
+          >Get In Touch</a
+        >
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+          About Me
+        </h2>
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/3">
+            <div
+              class="w-64 h-64 bg-white rounded-full mx-auto flex items-center justify-center"
+            >
+              <img src="alief.png" alt="" />
+              <!-- <svg
+                class="w-32 h-32 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                  clip-rule="evenodd"
+                ></path>
+              </svg> -->
+            </div>
+          </div>
+          <div class="md:w-2/3">
+            <p class="text-lg text-gray-700 mb-4">
+              Saya adalah seorang Fullstack Web Developer yang passionate dalam
+              menciptakan solusi digital yang inovatif dan user-friendly. Dengan
+              pengalaman dalam pengembangan aplikasi web dari front-end hingga
+              back-end, saya selalu berusaha untuk memberikan hasil terbaik
+              dalam setiap proyek.
+            </p>
+            <p class="text-lg text-gray-700 mb-4">
+              Saya memiliki keahlian dalam berbagai teknologi modern seperti
+              React, Node.js, dan database management. Saya juga senang belajar
+              teknologi baru dan mengikuti perkembangan terbaru di dunia web
+              development.
+            </p>
+            <p class="text-lg text-gray-700">
+              Tujuan saya adalah membantu klien dan perusahaan dalam mewujudkan
+              visi digital mereka melalui kode yang bersih, efisien, dan
+              scalable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+          My Projects
+        </h2>
+
+        <!-- Filter Buttons -->
+        <div class="flex justify-center mb-12">
+          <div class="relative inline-block w-64">
+            <select
+              id="filterDropdown"
+              class="w-full px-6 py-3 bg-white border-2 border-indigo-600 text-gray-700 rounded-lg font-semibold appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            >
+              <option value="all">All Projects</option>
+              <option value="Web Design">Web Design</option>
+              <option value="UI/UX">UI/UX</option>
+              <option value="Frontend">Frontend</option>
+            </select>
+            <div
+              class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-indigo-600"
+            >
+              <svg
+                class="fill-current h-4 w-4"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div
+          id="projectsGrid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+        >
+          <!-- Projects will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+          My Skills
+        </h2>
+        <div
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-4xl mx-auto"
+        >
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🟨</div>
+            <h3 class="font-semibold text-gray-800">JavaScript</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">⚛️</div>
+            <h3 class="font-semibold text-gray-800">React</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🟢</div>
+            <h3 class="font-semibold text-gray-800">Node.js</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🐘</div>
+            <h3 class="font-semibold text-gray-800">PHP</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🐍</div>
+            <h3 class="font-semibold text-gray-800">Python</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🎨</div>
+            <h3 class="font-semibold text-gray-800">Tailwind CSS</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🗄️</div>
+            <h3 class="font-semibold text-gray-800">MySQL</h3>
+          </div>
+          <div
+            class="text-center p-6 bg-gray-50 rounded-lg hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-3">🍃</div>
+            <h3 class="font-semibold text-gray-800">MongoDB</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+          Contact Me
+        </h2>
+        <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+          <!-- Contact Form -->
+          <div>
+            <div class="bg-white p-8 rounded-lg shadow-lg">
+              <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  placeholder="Your name"
+                />
+              </div>
+              <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  placeholder="your@email.com"
+                />
+              </div>
+              <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2"
+                  >Message</label
+                >
+                <textarea
+                  rows="4"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  placeholder="Your message..."
+                ></textarea>
+              </div>
+              <button
+                class="w-full bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition"
+              >
+                Send Message
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <div class="space-y-6">
+              <div
+                class="bg-white p-6 rounded-lg shadow-lg flex items-center gap-4"
+              >
+                <div class="bg-indigo-100 p-4 rounded-full">
+                  <svg
+                    class="w-6 h-6 text-indigo-600"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path
+                      d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                    ></path>
+                    <path
+                      d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-gray-800">Email</h3>
+                  <p class="text-gray-600">aliefadam6@gmail.com</p>
+                </div>
+              </div>
+
+              <div
+                class="bg-white p-6 rounded-lg shadow-lg flex items-center gap-4"
+              >
+                <div class="bg-pink-100 p-4 rounded-full">
+                  <svg
+                    class="w-6 h-6 text-pink-600"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-gray-800">Instagram</h3>
+                  <p class="text-gray-600">@aliefadm_</p>
+                </div>
+              </div>
+
+              <div
+                class="bg-white p-6 rounded-lg shadow-lg flex items-center gap-4"
+              >
+                <div class="bg-gray-800 p-4 rounded-full">
+                  <svg
+                    class="w-6 h-6 text-white"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-gray-800">GitHub</h3>
+                  <p class="text-gray-600">github.com/aliefadam</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="container mx-auto px-6 text-center">
+        <p>&copy; 2025 Alief Sya'arah Adam. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Project Data
+      const projects = [
+        {
+          title: "E-Commerce Platform",
+          description:
+            "Sebuah platform belanja online modern yang dilengkapi dengan integrasi pembayaran, sistem keranjang belanja, pelacakan pesanan, dan antarmuka pengguna yang responsif untuk meningkatkan pengalaman belanja secara digital.",
+          category: "Frontend",
+          image:
+            "https://images.unsplash.com/photo-1557821552-17105176677c?w=400&h=300&fit=crop",
+        },
+        {
+          title: "Portfolio Website",
+          description:
+            "Website portfolio profesional yang menampilkan karya, pengalaman, serta informasi pribadi dengan desain clean dan layout responsif sehingga nyaman diakses pada berbagai perangkat.",
+          category: "Web Design",
+          image:
+            "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=300&fit=crop",
+        },
+        {
+          title: "Mobile App UI",
+          description:
+            "Desain antarmuka aplikasi mobile yang fokus pada kenyamanan pengguna, navigasi intuitif, serta elemen visual yang menarik untuk meningkatkan pengalaman penggunaan pada perangkat iOS dan Android.",
+          category: "UI/UX",
+          image:
+            "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop",
+        },
+        {
+          title: "Dashboard Analytics",
+          description:
+            "Dashboard analitik interaktif dengan visualisasi data real-time, grafik dinamis, serta kontrol filter yang memudahkan pengguna dalam mengambil keputusan berbasis data.",
+          category: "Frontend",
+          image:
+            "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+        },
+        {
+          title: "Restaurant Website",
+          description:
+            "Website untuk restoran dengan tampilan menarik yang menyediakan menu digital, pemesanan online, serta informasi lokasi dan jam operasional untuk pengalaman pelanggan yang modern.",
+          category: "Web Design",
+          image:
+            "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop",
+        },
+        {
+          title: "Fitness App Design",
+          description:
+            "Konsep desain aplikasi fitness yang berfokus pada pelacakan aktivitas harian, panduan latihan, serta sistem progres yang memotivasi pengguna untuk mencapai target kesehatan mereka.",
+          category: "UI/UX",
+          image:
+            "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=400&h=300&fit=crop",
+        },
+      ];
+
+      // Render Projects
+      function renderProjects(filter = "all") {
+        const grid = document.getElementById("projectsGrid");
+        const filteredProjects =
+          filter === "all"
+            ? projects
+            : projects.filter((p) => p.category === filter);
+
+        grid.innerHTML = filteredProjects
+          .map(
+            (project) => `
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition project-card" data-category="${project.category}">
+                    <img src="${project.image}" alt="${project.title}" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="inline-block bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full text-sm font-semibold mb-2">${project.category}</span>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">${project.title}</h3>
+                        <p class="text-gray-600">${project.description}</p>
+                    </div>
+                </div>
+            `
+          )
+          .join("");
+      }
+
+      // Filter Functionality
+      // Filter Functionality
+      const filterDropdown = document.getElementById("filterDropdown");
+
+      filterDropdown.addEventListener("change", (e) => {
+        const filter = e.target.value;
+        renderProjects(filter);
+      });
+
+      // Initial render
+      renderProjects();
+
+      // Smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            mobileMenu.classList.add("hidden");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
